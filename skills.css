@@ -1,0 +1,50 @@
+.skills-section {
+  position: relative;
+  background: url("images/skillsBg.jpg") no-repeat center center;
+  background-size: cover;
+  color: #ffffff;
+  z-index: 1;
+  border-bottom: 1px solid #ffffff;
+}
+.skills-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  z-index: -1;
+}
+.skills-section h2 {
+  font-size: 45px;
+  font-family: "Consolas", "Courier New", monospace;
+  margin-bottom: 1rem;
+  padding-bottom: 50px;
+  color: #ffffff;
+}
+.skills-section .progress {
+  height: 1.2rem;
+  background: rgba(0,0,0,0.05);
+  border-radius: 8px;
+  overflow: hidden;
+  font-family: "Consolas", "Courier New", monospace;
+}
+.skills-section .progress-bar {
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+.skills-section h5 {
+  font-family: "Consolas", "Courier New", monospace;
+  font-weight: 700;
+}
+.game-box img {
+  transition: transform 0.3s ease;
+}
+.game-box img:hover {
+  transform: scale(1.05);
+}
+.skills-section .extra-note {
+  padding-left: 30rem;
+  font-style: italic;
+}

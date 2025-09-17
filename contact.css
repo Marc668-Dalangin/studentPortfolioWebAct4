@@ -1,0 +1,38 @@
+.contact-section {
+  position: relative;
+  background: url("images/contactBg.jpg") no-repeat center center;
+  background-size: cover;
+  color: #ffffff;
+  z-index: 1;
+}
+.contact-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  z-index: -1;
+}
+.contact-section h2 {
+color: #ffffff;
+font-family: "Consolas", "Courier New", monospace;
+font-size: 45px;
+}
+.contact-section .card {
+  background-color: transparent;
+  color: white;
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+.contact-section a:focus, .contact-section a:hover {
+  color: #E34F26;
+}
+.contact-section a {
+color: #ffffff;
+}
+.contact-section a:hover {
+text-decoration: underline;
+}

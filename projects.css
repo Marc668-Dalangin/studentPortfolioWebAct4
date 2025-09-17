@@ -1,0 +1,103 @@
+.projects-section {
+  position: relative;
+  background: url("images/projectsBg.jpg") no-repeat center center;
+  background-size: cover;
+  color: #ffffff;
+  z-index: 1;
+  border-bottom: 1px solid #ffffff;
+}
+.projects-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: -1;
+}
+.projects-section h2 {
+  font-family: "Consolas", "Courier New", monospace;
+  font-weight: 700;
+  font-size: 45px;
+}
+.projects-section h5 {
+  font-family: "Consolas", "Courier New", monospace;
+  font-weight: 700;
+}
+.projects-section .card {
+  border-radius: 10px;
+  transition: transform 200ms ease, box-shadow 200ms ease;
+  padding: 10px;
+}
+.projects-section .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(28,35,43,0.08);
+}
+.project-item-1 {
+  background-color: transparent;
+  border: 1px solid #FFE0B2;
+  border-radius: 8px; 
+  padding: 1rem;
+  color: #ffffff;
+}
+.project-item-2 {
+  background-color: transparent;
+  border: 1px solid #B3E5FC;
+  border-radius: 8px; 
+  padding: 1rem;
+  color: #ffffff;
+}
+.project-item-3 {
+  background-color: transparent;
+  border: 1px solid #C8E6C9;
+  border-radius: 8px; 
+  padding: 1rem;
+  color: #ffffff;
+}
+.project-item-4 {
+  background-color: transparent;
+  border: 1px solid #E1BEE7;
+  border-radius: 8px; 
+  padding: 1rem;
+  color: #ffffff;
+}
+.html {
+  color: #E34F26;
+}
+.css {
+  color: #1572B6;
+}
+.mysql {
+  background: linear-gradient(90deg, #4479A1 0%, #00758F 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+.javascript {
+  color: #F7DF1E;
+}
+.java {
+  background: linear-gradient(90deg, #007396 0%, #ff8c00 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+.cpp {
+  color: #00599C;
+}
+.python {
+  background: linear-gradient(90deg, #3776AB 0%, #FFD43B 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+
+
+

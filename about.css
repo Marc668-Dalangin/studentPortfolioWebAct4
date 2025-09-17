@@ -1,0 +1,64 @@
+.about-section {
+  position: relative;
+  background: url("images/aboutBg.jpg") no-repeat center center;
+  background-size: cover;
+  color: #ffffff;
+  z-index: 1;
+  border-bottom: 1px solid #ffffff;
+}
+.about-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: -1;
+}
+.about-section img {
+  transition: transform 0.3s ease;
+}
+.about-section img:hover {
+  transform: scale(1.05);
+}
+.about-section .card {
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  overflow: hidden;
+  background: transparent;
+  color: #ffffff;
+}
+.about-section h1 {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  font-family: "Consolas", "Courier New", monospace;
+}
+.about-section .card-text {
+  color: rgb(255, 255, 255);
+  text-align: justify;
+  background: transparent;
+}
+.about-section li {
+  font-size: 17px;
+}
+.about-section p.lead {
+  color: #3a4752;
+}
+.about-section .about-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.blue-bar {
+  color: blue;
+}
+.red-bar {
+  color: red;
+}
+.green-bar {
+  color: green;
+}
+.php {
+  color: #777BB4;
+}
